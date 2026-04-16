@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Parquímetro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="app">
+        <div class="card">
+            <h1>🚗 Parquímetro</h1>
+            <p class="sub">Insira o valor para calcular o tempo</p>
+
+            <div class="input-group">
+                <span>R$</span>
+                <input type="number" id="valor" placeholder="0.00" step="0.01">
+            </div>
+
+            <button onclick="calcular()">Calcular</button>
+
+            <div id="resultado" class="resultado"></div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
